@@ -16,7 +16,7 @@ In the standard SWADE system, all items display a (x1) next to their name even i
 ### **Installation:**
 1. To install, import this manifest into the module browser or search for 'SWADE Clear Sheet'.
 
-2. Activate SWADE Sheet Tweak in your World Settings.
+2. Activate SWADE Clear Sheet in your World Settings.
 
 3. Open any Actor sheet—the interface will be cleaned up instantly.
 
