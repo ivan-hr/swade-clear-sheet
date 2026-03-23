@@ -1,5 +1,5 @@
 # SWADE Clear Sheet
-Specifically targets and removes the (x1) quantity indicator from item names to keep the character sheet UI clean.
+Specifically targets and removes the (x1) item count indicator from item names to keep the character sheet UI clean.
 
 ### **Full Description:**
 
