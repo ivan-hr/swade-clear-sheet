@@ -1,0 +1,30 @@
+{
+  "id": "swade-clear-sheet",
+  "title": "SWADE Clear Sheet",
+  "description": "Specifically targets and removes the (x1) quantity indicator from item names to keep the character sheet UI clean.",
+  "authors": [
+    {
+      "name": "ivan-hr",
+      "discord": "user41635"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "swade",
+        "type": "system",
+        "compatibility": { "minimum": "5.2.0", "verified": "5.2.0" }
+      }
+    ]
+  },
+  "esmodules": ["scripts/main.js"],
+  "url": "https://github.com/ivan-hr/swade-clear-sheet",
+  "manifest": "https://raw.githubusercontent.com/ivan-hr/swade-clear-sheet/main/module.json",
+  "download": "https://github.com/ivan-hr/swade-clear-sheet/releases/latest/download/module.zip"
+}
